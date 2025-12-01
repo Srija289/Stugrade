@@ -1,0 +1,60 @@
+/* Theme Variables */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222222;
+  --primary-color: #0057ff;
+}
+
+/* Dark Theme Variables */
+body.dark-theme {
+  --bg-color: #1e1e1e;
+  --text-color: #f1f1f1;
+  --primary-color: #6fb0ff;
+}
+
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  transition: 0.4s;
+}
+
+.container {
+  padding: 2rem;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.header h1 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.header button {
+  background: var(--primary-color);
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.header button:hover {
+  opacity: 0.8;
+}
+
+/* Card */
+.card {
+  padding: 1rem;
+  border-left: 4px solid var(--primary-color);
+  background: var(--bg-color);
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}

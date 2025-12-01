@@ -1,0 +1,43 @@
+:root{
+    --mani:#3498db;
+    --srija:#294483;
+    --meghana:12px;
+    --madhu:20px;
+}
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background: linear-gradient(90deg,#071501,#a53903);
+    color:var(--mani);
+    font-size:var(--madhu);
+}
+.header{
+    background-color:var(--srija);
+    padding:calc(var(--meghana) * 2);
+    text-align:center;
+    font-size:25px;
+    font-weight:bold;
+}
+.job-card:nth-child(4){
+    font-weight:bold;
+}
+.apply-btn{
+    animation: glow 2s infinite;
+    cursor:pointer;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    background-color:var(--mani);
+    color:#fff;
+}
+@keyframes glow{
+    0%{
+        box-shadow:0 0 5px var(--mani);
+    }
+    50%{
+        box-shadow:0 0 20px var(--mani);
+    }
+    100%{
+        box-shadow:0 0 5px var(--mani);
+    }
+}

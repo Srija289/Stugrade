@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link type="text/css"rel="stylesheet"href="../css/login.css"></link>
+</head>
+<div class="Header" style="background-color: rgb(164, 214, 230);">
+             <nav>
+          <ul>
+            <li><a href="Homepage.html">Homepage</a></li>
+            <li><a href="Jobseeker.html">Jobseeker</a></li>
+            <li><a href="Employer.html">Employer</a></li>
+            <li><a href="Admin.html">Admin</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li class="dropdown">
+                <a href="#">Courses Promotion</a>
+                <ul class="dropdown-menu">
+            <li><a href="JobList.html">Job List</a></li>
+            <li><a href="Login.html">Login</a></li>
+            <li><a href="Videoguide2.html">Video Guide 2</a> </li>
+            <li><a href="Videoguide1.html">Video Guide 1</a></li>
+         </ul>
+            </li> 
+          </ul>
+         </nav>
+        </div>
+<body>
+    <div class="container">
+        <div class="left-panel" id="left-panel">
+            <img src="image 1.jpg" alt="KLJobportal">
+            <div class="color-picker">
+                <div class="color-btn" style="background-color: #6f058f" onclick="varsha('#6f058f')"></div>
+                <div class="color-btn" style="background-color: #05bd8c" onclick="varsha('#05bd8c')"></div>
+                <div class="color-btn" style="background-color: #20033f" onclick="varsha('#20033f')"></div>
+                <div class="color-btn" style="background-color: #16d64f" onclick="varsha('#16d64f')"></div>
+                <div class="color-btn" style="background-color: #126a8d" onclick="varsha('#126a8d')"></div>
+                <div class="color-btn" style="background-color: #d833a4" onclick="varsha('#d833a4')"></div>
+            </div>
+        </div>
+        <div class="right-panel">
+            <input type="text"placeholder="Enter your username">
+            <input type="password"placeholder="Enter yout password">
+            <button id="button">Login</button>
+        </div>
+    </div>
+    <script>
+        function varsha(color){
+            document.getElementById("left-panel").style.backgroundColor=color;
+              document.getElementById("button").style.backgroundColor=color;
+        }
+    </script>
+    
+</body>
+</html>

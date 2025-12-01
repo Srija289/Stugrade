@@ -1,0 +1,17 @@
+.card, .highlight {
+  background-color: #3498db;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.card h3, .highlight h3 {
+  margin-bottom: 10px;
+}
+.card p, .highlight p {
+  font-size: 14px;
+}
+
+.highlight {
+  background-color: rgb(95.3179916318, 173.9790794979, 226.6820083682);
+}/*# sourceMappingURL=scssexample1.css.map */

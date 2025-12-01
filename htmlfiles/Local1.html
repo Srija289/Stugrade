@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>localStorage</title>
+</head>
+<div class="Header" style="background-color: rgb(164, 214, 230);">
+             <nav>
+          <ul>
+            <li><a href="Homepage.html">Homepage</a></li>
+            <li><a href="Jobseeker.html">Jobseeker</a></li>
+            <li><a href="Employer.html">Employer</a></li>
+            <li><a href="Admin.html">Admin</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li class="dropdown">
+                <a href="#">Courses Promotion</a>
+                <ul class="dropdown-menu">
+            <li><a href="JobList.html">Job List</a></li>
+            <li><a href="Login.html">Login</a></li>
+            <li><a href="Videoguide2.html">Video Guide 2</a> </li>
+            <li><a href="Videoguide1.html">Video Guide 1</a></li>
+         </ul>
+            </li> 
+          </ul>
+         </nav>
+        </div>
+<body>
+    <script>
+        const user = {name : "Srija", age:18}
+        localStorage.setItem("user",JSON.stringify(user));
+        const saveduser = JSON.parse(localStorage.getItem("user"));
+        console.log(saveduser);
+    </script>
+</body>
+</html>

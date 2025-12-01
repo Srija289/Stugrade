@@ -1,0 +1,224 @@
+
+// --------------------------------------
+// SCSS VARIABLES
+// --------------------------------------
+$radius: 18px;
+$transition: 0.3s ease;
+
+// Mixin for shadow
+@mixin card-shadow {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+// Mixin for flex center
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// --------------------------------------
+// THEMING WITH CSS CUSTOM PROPERTIES
+// --------------------------------------
+:root {
+  --bg: #f4f4f4;
+  --text: #222;
+  --card-bg: #fff;
+}
+
+.theme-dark {
+  --bg: #1b1b1b;
+  --text: #e6e6e6;
+  --card-bg: #2a2a2a;
+}
+
+.theme-light {
+  --bg: #f4f4f4;
+  --text: #222;
+  --card-bg: #fff;
+}
+
+// --------------------------------------
+// GLOBAL STYLING
+// --------------------------------------
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+  transition: background $transition, color $transition;
+  padding: 20px;
+}
+
+header {
+  @include flex-center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .theme-switcher {
+    button {
+      padding: 8px 14px;
+      margin-left: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: var(--card-bg);
+      transition: $transition;
+
+      &:hover {
+        transform: scale(1.07);
+      }
+    }
+  }
+}
+
+// --------------------------------------
+// PRODUCT CARD STYLING
+// --------------------------------------
+#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+
+  .product-card {
+    background: var(--card-bg);
+    color: var(--text);
+    border-radius: $radius;
+    padding: 20px;
+    @include card-shadow;
+    transition: transform $transition;
+
+    &:hover {
+      transform: translateY(-6px);
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .desc {
+      opacity: 0.85;
+      margin-bottom: 10px;
+    }
+
+    .extra {
+      font-size: 14px;
+      background: rgba(0,0,0,0.08);
+      padding: 5px 10px;
+      border-radius: 6px;
+      width: fit-content;
+    }
+
+    // Nested styling for product types
+    &.electronic {
+      border-left: 8px solid #4a90e2;
+    }
+
+    &.clothing {
+      border-left: 8px solid #e26a6a;
+    }
+  }
+}
+img {
+    width: 50%;
+    height: 10px;
+    object-fit: cover;
+    border-radius: $radius;
+    margin-bottom: 12px;
+}
+
+.product-card {
+    background: var(--card-bg);
+    color: var(--text);
+    border-radius: $radius;
+    padding: 15px;
+    width: 88%;
+    margin: auto;
+    @include card-shadow;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+
+    // Shrink card size
+    max-width: 240px;
+
+    // Hover animation
+    &:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .product-card img {
+    width: 100%;
+    height: 190px;   // increased from 140px
+    object-fit: cover;
+    border-radius: $radius;
+    margin-bottom: 12px;
+    transition: transform 0.3s ease;
+}
+
+
+    &:hover img {
+        transform: scale(1.05);
+    }
+
+    h2 {
+        margin-bottom: 6px;
+        font-size: 17px; // reduced
+    }
+
+    .price {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 6px;
+    }
+
+    .desc {
+        font-size: 14px;
+        opacity: 0.85;
+        margin-bottom: 8px;
+    }
+
+    .extra {
+        font-size: 13px;
+        background: rgba(0,0,0,0.1);
+        padding: 4px 8px;
+        border-radius: 6px;
+        width: fit-content;
+        margin-bottom: 10px;
+    }
+
+    // Add to Cart button
+    .cart-btn {
+        width: 100%;
+        padding: 8px 0;
+        margin-top: 8px;
+        border: none;
+        border-radius: 8px;
+        background: #4a90e2;
+        color: white;
+        font-weight: bold;
+        transition: background 0.25s ease, transform 0.25s ease;
+
+        &:hover {
+            background: #357ac9;
+            transform: scale(1.03);
+        }
+    }
+
+    &.electronic {
+        border-left: 6px solid #4a90e2;
+    }
+
+    &.clothing {
+        border-left: 6px solid #e26a6a;
+    }
+}

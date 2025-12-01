@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elections | Election Monitoring System</title>
+  <link rel="stylesheet" href="../css files/Elections.css">
+  
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">ELECTION MONITORING SYSTEM</div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Elections.html" class="active">Elections</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-header">
+    <h1>Election Monitoring Dashboard</h1>
+    <p>Track ongoing, past, and upcoming elections across the nation.</p>
+  </section>
+
+  <!-- Tabs -->
+  <section class="tabs-container">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="openTab('current')">🗳 Current</button>
+      <button class="tab-btn" onclick="openTab('past')">📅 Past</button>
+      <button class="tab-btn" onclick="openTab('results')">🏆 Results</button>
+    </div>
+
+    <!-- Current Elections -->
+    <div class="tab-content active" id="current">
+      <div class="cards">
+        <div class="card">
+          <h3>Telangana State Assembly 2025</h3>
+          <p>Live updates of polling across districts.</p>
+          <span class="status ongoing">Ongoing</span>
+        </div>
+        <div class="card">
+          <h3>Delhi Municipal Elections 2025</h3>
+          <p>Voting underway for all wards. Transparent and monitored.</p>
+          <span class="status ongoing">Ongoing</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Past Elections -->
+    <div class="tab-content" id="past">
+      <div class="cards">
+        <div class="card">
+          <h3>General Elections 2024</h3>
+          <p>Concluded successfully with 72% voter turnout.</p>
+          <span class="status completed">Completed</span>
+        </div>
+        <div class="card">
+          <h3>Presidential Elections 2024</h3>
+          <p>Global attention with transparent management.</p>
+          <span class="status completed">Completed</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div class="tab-content" id="results">
+      <div class="cards">
+        <div class="card">
+          <h3>Maharashtra Assembly</h3>
+          <p>Party A secured majority with 140 seats out of 240.</p>
+          <span class="status result">Result Declared</span>
+        </div>
+        <div class="card">
+          <h3>Bengaluru Municipal Elections</h3>
+          <p>Party B achieved 60% vote share.</p>
+          <span class="status result">Result Declared</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Election Monitoring System | Transparent Democracy</p>
+  </footer>
+</body>
+</html>

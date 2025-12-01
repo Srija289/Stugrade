@@ -1,0 +1,107 @@
+/* ---------- Global ---------- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f4f7fb;
+  color: #222;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: #004aad;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  color: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin: 0 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #ffda79;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 80px;
+  background: linear-gradient(135deg, #4f86ed, #003c9e);
+  color: white;
+  min-height: 80vh;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.buttons .btn {
+  background: white;
+  color: #004aad;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-right: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #ffda79;
+  color: #004aad;
+}
+
+.hero-img img {
+  width: 300px;
+  border-radius: 12px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating image animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateX(+10px); }
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  background: #004aad;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}

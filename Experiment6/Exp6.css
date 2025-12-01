@@ -1,0 +1,28 @@
+body{
+    background: linear-gradient(to right,#e2a886,#e69f43);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    text-align: center;
+}
+input{
+    padding: 10px;
+    margin: 8px;
+    border: none;
+    border-radius: 6px;
+    width:70%;
+    transition: box-shadow 0.3s ease;
+}
+button{
+    padding: 12px 20px;
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.4s ease;
+}

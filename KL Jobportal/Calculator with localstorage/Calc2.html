@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link type="text/css" rel="stylesheet" href="Calc2.css"></link>
+</head>
+<body>
+    <div class="container">
+  <div class="calc-box">
+    <h1>Srija-2500080271</h1>
+    <h2>🧮 Calculator</h2>
+    <input id="num1" type="number" placeholder="Enter first number"><br>
+    <input id="num2" type="number" placeholder="Enter second number"><br>
+    <div>
+      <button onclick="calc('+')">+</button>
+      <button onclick="calc('-')">-</button>
+      <button onclick="calc('*')">*</button>
+      <button onclick="calc('/')">÷</button>
+    </div>
+    <p id="result"></p>
+  </div>
+
+  <div class="history-box">
+    <h2>📜 History</h2>
+    <ul id="historyList"></ul>
+    <button class="clear-btn" onclick="clearHistory()">Clear History</button>
+        <button onclick="calculate()">Result</button>   
+        <h3 id="result"></h3> 
+  </div>
+</div>
+
+<script src = "./Calc2.js"></script>
+</body>
+</html>

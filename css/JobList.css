@@ -1,0 +1,69 @@
+body {
+    margin : 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgb(107, 210, 236);
+    color: rgb(0, 10, 10);
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(218, 112, 170);
+    color: white;
+    padding: 15px 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.search-bar {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    width: 250px;
+    font-size: 1em;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.search-bar:focus {
+    box-shadow: 0 0 8px rgba(10, 0, 0, 0.7);
+    background: rgb(160, 214, 231);
+    color: black;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+
+}
+
+
+h2 {
+    margin-top: 20px;
+    font-weight: 600;
+    color: rgb(80, 98, 255);
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background: rgb(218, 112, 170);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow:  0 4px 10px black;
+    transition: 0.2 ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.18);
+}
